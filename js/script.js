@@ -1,9 +1,9 @@
 // Welcome Text
-// let userName = prompt("Enter your name:");
-// if (userName) {
-//   document.getElementById("welcomeText").innerText =
-//     "Hi " + userName + ", Welcome To Website";
-// }
+let userName = prompt("Enter your name:");
+if (userName) {
+  document.getElementById("welcomeText").innerText =
+    "Hi " + userName + ", Welcome To Website";
+}
 
 // Form Validation
 // Form Validation & Submit
