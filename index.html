@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <table width="100%">
+      <tr>
+        <td width="30%">
+          <img src="images/logo.jpg" alt="Logo" height="50">
+        </td>
+        <td class="nav-cell">
+          <a href="#home">Home</a> |
+          <a href="#profile">Our Profile</a> |
+          <a href="#portfolio">Portofolio</a> |
+          <a href="#message">Message Us</a>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <!-- Banner -->
+  <section id="home" class="banner">
+    <h1 id="welcomeText">Hi My Name Andika B R , Welcome To Website</h1>
+    <p>Ini adalah website latihan pertama.</p>
+    <br>
+    <div class="banner-box"><img src="images/banner.jpg"></div>
+  </section>
+
+  <!-- Our Headquarter -->
+  <section id="profile" class="hq">
+    <h1>Our Headquarter</h1>
+    <div class="hq-container">
+      <div class="hq-item">
+        <div class="circle">
+          <img src="images/jakarta.jpg" alt="jakarta">
+        </div>
+        <h3>Jakarta</h3>
+      </div>
+      <div class="hq-item">
+        <div class="circle">
+          <img src="images/bandung.jpg" alt="bandung">
+        </div>
+        <h3>Bandung</h3>
+      </div>
+      <div class="hq-item">
+        <div class="circle">
+          <img src="images/surabaya.jpg" alt="surabaya">
+        </div>
+        <h3>Surabaya</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portofolio -->
+  <section id="portfolio" class="portfolio">
+    <h1>Portofolio</h1>
+
+    <div class="portfolio-container">
+
+      <div class="portfolio-item">
+        <img src="images/logo.jpg" alt="Logo">
+        <h2>Website Company</h2>
+        <p>Website company profile menggunakan HTML, CSS, dan JavaScript.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message Us -->
+  <section id="message" class="message-section">
+    <h1>Message Us</h1>
+
+    <div class="message-container">
+
+      <!-- Form -->
+      <form id="contactForm" class="form-box">
+
+        <label for="name">Nama</label>
+        <input type="text" id="name" name="name" placeholder="Masukan Nama Anda" required>
+
+        <label for="tanggalLahir">Tanggal Lahir</label>
+        <input type="text" id="tanggalLahir" name="tanggalLahir" placeholder="Pilih tanggal lahir" required>
+
+        <label>Jenis Kelamin</label>
+        <div class="radio-group">
+          <input type="radio" id="laki" name="jenisKelamin" value="Laki-laki" required>
+          <label for="laki">Laki-laki</label>
+
+          <input type="radio" id="perempuan" name="jenisKelamin" value="Perempuan">
+          <label for="perempuan">Perempuan</label>
+        </div>
+
+        <label for="messageText">Pesan</label>
+        <textarea id="messageText" name="messageText" placeholder="Tinggalkan Pesan Disini ya ..." required></textarea>
+
+        <button type="submit">Submit</button>
+
+      </form>
+
+      <!-- Result -->
+      <div id="result" class="result-box">
+        <h3>PESAN</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>Created By Andika BR</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      flatpickr("#tanggalLahir", {
+        dateFormat: "d-m-Y",
+        maxDate: "today"
+      });
+    });
+  </script>
+</body>
+
+</html>
